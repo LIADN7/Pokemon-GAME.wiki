@@ -1,1 +1,6 @@
-Welcome to the Pokemon-GAME wiki!
+**Pokemon-GAME wiki**
+This wiki has:
+
+
+
+
