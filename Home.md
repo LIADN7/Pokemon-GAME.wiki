@@ -1,12 +1,13 @@
 **Pokemon-GAME wiki**
 
 This wiki has:
-* GeoLocation 
-* Edges 
-* Connection 
-* Nodes 
-* 
-* 
+* class Connection 
+* class Edges 
+* class GeoLocation 
+* class Nodes 
+* class Point
+* WGraph_Algo  
+* WGraph_DS 
 
 
 
