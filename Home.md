@@ -7,7 +7,7 @@
 The page of the wiki:
 * home -> Introducing the program
 
-*Explanations of classes from the program -
+* Explanations of classes from the program -
 * class Connection 
 * class Edges 
 * class GeoLocation 
