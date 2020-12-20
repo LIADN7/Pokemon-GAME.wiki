@@ -1,0 +1,4 @@
+Pokemon-GAME wiki!
+
+
+
