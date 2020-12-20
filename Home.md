@@ -1,7 +1,7 @@
 **Pokemon-GAME wiki**
 
 
-
+![](https://github.com/LIADN7/Pokemon-GAME/blob/master/img/icon.png)
 
 
 This wiki has:
