@@ -50,20 +50,12 @@ Displays a message if succeeded to upload
 ![](https://github.com/LIADN7/Pokemon-GAME/blob/master/img/upload.png)
 
 
-After pressing the button to start the game, the game start to run and 
-
+After pressing the button to start the game, the game start to run and shown on screen the "agents" move to catch the Pokemon
 
 
 ![](https://github.com/LIADN7/Pokemon-GAME/blob/master/img/GamePlay11.png)
 
 ![](https://github.com/LIADN7/Pokemon-GAME/blob/master/img/GamePlay0.png)
-
-
-
-
-
-
-
 
 
 
