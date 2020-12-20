@@ -1,5 +1,9 @@
 **Pokemon-GAME wiki**
 
+
+
+
+
 This wiki has:
 * class Connection 
 * class Edges 
@@ -10,4 +14,7 @@ This wiki has:
 * WGraph_DS 
 
 
+The game gets a directed graph which represents ways and targets,
+It also receives Pokemon placements from the server and places "agents" on points.
 
+The purpose of the game is to catch a lot of Pokemon in the shortest time and "moves" as low as possible.
