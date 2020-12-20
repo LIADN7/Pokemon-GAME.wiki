@@ -4,14 +4,17 @@
 ![](https://github.com/LIADN7/Pokemon-GAME/blob/master/img/icon.png)
 
 
-This wiki has:
+The page of the wiki:
+* home -> Introducing the program
+
+*Explanations of classes from the program -
 * class Connection 
 * class Edges 
 * class GeoLocation 
 * class Nodes 
 * class Point
-* WGraph_Algo  
-* WGraph_DS 
+* class WGraph_Algo  
+* class WGraph_DS 
 
 
 The game gets a directed graph which represents ways and targets,
